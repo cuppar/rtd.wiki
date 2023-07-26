@@ -1,1 +1,1 @@
-Welcome to the rtd wiki!
+# Learn Rust by 500 lines

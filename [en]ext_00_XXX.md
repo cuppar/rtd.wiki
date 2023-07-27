@@ -1,4 +1,5 @@
 # This is an example of extended reading, the branch line of our tutorial
+English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5Dext_00_XXX)
 
 - Branch line: Some more complicated Rust knowledge points or computer science concepts encountered in the process of making RTD applications will have corresponding extended reading
    - usually explain the principle

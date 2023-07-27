@@ -63,8 +63,9 @@ In short, anyone familiar with any programming language, especially engineers in
      - what tradeoffs were made
      - What are the pros and cons, etc.
 
-Branch extension reading will like this:
-> Extension reading: [XXX]()
+Branch extended reading will like this:
+
+###### Extended reading: [XXX]()
 
 link to the page in `[en]ext_01_xxx` format page (most likely [TODO] at the beginning of tutorial writing)
 

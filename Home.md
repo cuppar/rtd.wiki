@@ -1,6 +1,6 @@
 # Learn Rust by 500 lines code
 [![crate_version](https://img.shields.io/crates/v/rtd-tutorial)](https://crates.io/crates/rtd-tutorial)
-[![crate_downloads](https://img.shields.io/crates/d/rtd-tutorial?label=Crate%20Downloads&color=blue)](https://crates.io/crates/rtd-tutorial)
+[![crate_downloads](https://img.shields.io/crates/d/rtd-tutorial?color=blue)](https://crates.io/crates/rtd-tutorial)
 [![license](https://img.shields.io/crates/l/rtd-tutorial?color=red)](https://github.com/cuppar/rtd/blob/master/LICENSE)
 
 English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D00_Home)

@@ -51,7 +51,7 @@ In short, anyone familiar with any programming language, especially engineers in
 - Assume that the reader knows nothing about Rust. I will stop and explain every new Rust-related concept in the tutorial when it first appears, and I will not assume that you have the corresponding background knowledge
 - Each chapter has the complete code of the chapter, which can be run directly
 - Game-based learning, divided into two lines, the main line and the branch line
-   - Mainline: Complete RTD CLI App
+   - Main line: Complete RTD CLI App
      - Just want to be able to use it, and don't do in-depth exploration of some advanced concepts to ensure that you can easily make applications
    - Branch line: extended reading of some Rust knowledge points or computer science concepts encountered in the process
      - usually explain the principle

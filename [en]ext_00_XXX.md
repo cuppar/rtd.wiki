@@ -1,4 +1,4 @@
-# This is an example of extended reading, the side quest of our tutorial
+# This is an example of extended reading, the branch line of our tutorial
 
 - Branch line: Some more complicated Rust knowledge points or computer science concepts encountered in the process of making RTD applications will have corresponding extended reading
    - usually explain the principle

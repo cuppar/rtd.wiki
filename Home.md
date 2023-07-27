@@ -3,7 +3,7 @@
 [![crate_downloads](https://img.shields.io/crates/d/rtd-tutorial?color=blue)](https://crates.io/crates/rtd-tutorial)
 [![license](https://img.shields.io/crates/l/rtd-tutorial?color=red)](https://github.com/cuppar/rtd/blob/master/LICENSE)
 
-English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D00_Home)
+English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D00_%E9%A6%96%E9%A1%B5)
 
 > (This tutorial is under development, unfinished parts will be marked with [TODO])
 

@@ -8,7 +8,7 @@
 
 ## 为什么要学Rust
 - 性能/安全/生产效率，众多编程语言在这三者的权衡中，都只能取其二去其一，但Rust鱼与熊掌兼得
-- linux kernel从来只认C语言，Rust创造了历史，成为历史上第一门[进入linux kernel](https://docs.kernel.org/rust/index.html)的官方非C语言
+- Linux kernel从来只认C语言，Rust创造了历史，成为历史上第一门[进入linux kernel](https://docs.kernel.org/rust/index.html)的官方非C语言
 - [微软正在用Rust重写部分Windows内核](https://www.thurrott.com/windows/282471/microsoft-is-rewriting-parts-of-the-windows-kernel-in-rust)
 - 世界一流的开发体验和工具链，Rust是我用过开发体验最好的语言，没有之一
   - `rustup` Rust 自身和相应工具链的安装/升级/多版本等功能，一键管理
@@ -20,7 +20,7 @@
 ## 为什么通过RTD学习Rust
 - 简洁，用500行代码的教程教会你Rust中80%最常用的知识
 - `Learning by doing` 比只看不做，只读不写，有着更高的知识留存率
-- Rust 拥有世界一流的文档和教程，但如果你是Rust初学者，你可能会听说过Rust `陡峭的学习曲线` ，比如我自学到能写出这份教程，至少花了2个月以上的全职学习时间，并且，我只学到了看过知识的不到一半，在我制作这份教程的过程中，我对一些知识点的理解也在逐渐深化，通过跟随RTD完成一个小项目，熟悉了Rust中最常用的功能后，再去阅读Rust优秀且厚厚的 `圣经` ，会显得更加游刃有余。优秀的Rust资料包括但不限于：
+- Rust 拥有世界一流的文档和教程，但如果你是Rust初学者，你可能会听说过Rust `陡峭的学习曲线` ，比如我自学到能写出这份教程，至少花了每天5小时以上，持续2个月以上的学习时间，并且，我只学到了看过知识的不到一半，在我制作这份教程的过程中，我对一些知识点的理解也在逐渐深化，通过跟随RTD完成一个小项目，熟悉了Rust中最常用的功能后，再去阅读Rust优秀且厚厚的 `圣经` ，会显得更加游刃有余。优秀的Rust资料包括但不限于：
   - [Rust The Book](https://doc.rust-lang.org/book/): Rust圣经
   - [Rust By Example](https://doc.rust-lang.org/rust-by-example/): Rust各知识点的例子
   - [Rustlings](https://github.com/rust-lang/rustlings/): Rust练习集

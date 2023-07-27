@@ -63,3 +63,7 @@ Branch extension reading will like this:
 > Extension reading: [XXX]()
 
 link to the page in `[en]ext_01_xxx` format page (most likely [TODO] at the beginning of tutorial writing)
+
+---
+
+[Next >]()

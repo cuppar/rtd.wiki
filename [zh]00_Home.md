@@ -1,7 +1,10 @@
 # 500行代码学会Rust
-English | 中文 
+[English](https://github.com/cuppar/rtd/wiki) | 中文
 
 > (本教程正在开发中，开发过程中未完成的部分会用[TODO]标出)
+
+## 结果预览
+你可以[预览](https://github.com/cuppar/rtd/blob/master/readme_zh.md#500%E8%A1%8C%E4%BB%A3%E7%A0%81%E5%AD%A6%E4%BC%9Arust)通过本教程你可以得到什么。
 
 ## 为什么要学Rust
 - 性能/安全/生产效率，众多编程语言在这三者的权衡中，都只能取其二去其一，但Rust鱼与熊掌兼得。
@@ -13,6 +16,15 @@ English | 中文
   - `rustfmt` Rust 的官方格式化工具，在也不用为括号和换行进行“圣战”
   - `rustdoc` Rust 的文档生成工具，代码写完，文档就写完
 - 最重要的一点是: Safe Rust 编译通过 == 无BUG(无悬停指针/悬停引用/内存泄漏，逻辑BUG除外)
+
+## 为什么通过RTD学习Rust
+- 简洁，用500行代码的教程教会你Rust中80%最常用的知识。
+- `Learning by doing` 比只看不做，只读不写，有着更高的知识留存率。
+- Rust 拥有世界一流的文档和教程，但如果你是Rust初学者，你可能会听说过Rust `陡峭的学习曲线` ，比如我自学到能写出这份教程，至少花了2个月以上的全职学习时间，并且，我只学到了看过知识的不到一半，在我制作这份教程的过程中，我对一些知识点的理解也在逐渐深化，通过跟随RTD完成一个小项目，熟悉了Rust中最常用的功能后，再去阅读Rust优秀且厚厚的 `圣经` ，会显得更加游刃有余。优秀的Rust资料包括但不限于：
+  - [Rust The Book](https://doc.rust-lang.org/book/): Rust圣经
+  - [Rust By Example](https://doc.rust-lang.org/rust-by-example/): Rust各知识点的例子
+  - [Rustlings](https://github.com/rust-lang/rustlings/): Rust练习集
+- 如果你已经阅读过以上的一部分资料，那么你会能更加容易的跟随RTD教程，但那不是必须的，我会假设你对Rust一无所知。
 
 ## 前置知识
 - 熟悉任意一门编程语言的简单编程经验，知道什么是`变量`，`条件`，`循环`，`作用域`等

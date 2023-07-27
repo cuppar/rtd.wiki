@@ -69,5 +69,7 @@ Branch extension reading will like this:
 link to the page in `[en]ext_01_xxx` format page (most likely [TODO] at the beginning of tutorial writing)
 
 ---
+Interesting fact: I use RTD to complete the RTD tutorial, :)
+---
 
 [Next >](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements)

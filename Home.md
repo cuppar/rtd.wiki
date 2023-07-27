@@ -7,7 +7,7 @@ English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D00_%E9%A6%96%E9%A1
 
 ---
 > (This tutorial is under development, unfinished parts will be marked with [TODO])
-###### Extended reading: [Tutorial progress notes]()
+###### Extended reading: [Tutorial progress notes](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_99_Tutorial_progress_notes)
 
 ---
 # Result preview
@@ -64,9 +64,9 @@ In short, anyone familiar with any programming language, especially engineers in
 
 Branch extended reading will like this:
 
-###### Extended reading: [XXX]()
+###### Extended reading: [XXX](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_00_XXX)
 
-link to the page in `[en]ext_01_xxx` format page (most likely [TODO] at the beginning of tutorial writing)
+link to the page in `[en]ext_00_XXX` format page (most likely [TODO] at the beginning of tutorial writing)
 
 ---
 Interesting fact: I use RTD to complete the RTD tutorial, :)

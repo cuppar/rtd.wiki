@@ -7,4 +7,4 @@
 - By the way, the feedback/comments/issues/star/downloads of every readers are the biggest motivation and the best reminder for me to update the tutorial :)
 
 ---
-[< Back]()
+[< Back](https://github.com/cuppar/rtd/wiki/#extended-reading-tutorial-progress-notes)

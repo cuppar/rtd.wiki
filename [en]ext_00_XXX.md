@@ -11,6 +11,6 @@
 - In the early stage of tutorial writing, the probability of extended reading is [TODO]. Just like playing a game, the most important thing is to clear the main story first
 
 ---
-[< Back]()
+[< Back](https://github.com/cuppar/rtd/wiki/#extended-reading-xxx)
 
 **^^^^^** Each extended reading has a button to return to the corresponding chapter extended reading link

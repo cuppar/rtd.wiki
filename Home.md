@@ -48,6 +48,8 @@ In short, anyone familiar with any programming language, especially engineers in
 
 # Who is not suitable for learning
 - Programming beginners, Rust is not suitable for learn programming as the first language entry
+  - I thought so at first
+  - But after contacting the feedback from some people in the Rust community who are actually using Rust as their first programming language, I think I should reconsider whether this view is correct
 - **Special note**: Engineers who are too proficient in a specific language need to put aside stereotyped concepts in their minds when they first learn Rust. Because Rust is quite different from most mainstream programming languages due to its breakthrough and innovative features, if you are too proficient in a specific language, you will inevitably bring in some existing concepts, which will easily cause confusion
 
 # Tutorial notes

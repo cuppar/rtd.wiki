@@ -1,5 +1,5 @@
 # 这是一个扩展阅读的示例，也就是我们教程的支线任务
-[English](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_00_XXX) | 中文
+[English](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_XXX) | 中文
 
 - 支线：制作RTD应用过程中遇到的某些较复杂的Rust知识点或计算机科学概念时，都会有相应的扩展阅读
   - 通常解释原理

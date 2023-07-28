@@ -1,5 +1,5 @@
 # 教程进度说明
-[English](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_99_Tutorial_progress_notes) | 中文
+[English](https://github.com/cuppar/rtd/wiki/%5Ben%5Dext_Tutorial_progress_notes) | 中文
 
 - 该教程正在紧张的开发中，我应该给予每一位读者在该教程上花费的宝贵时间足够的尊重。
 - 我必须精益求精，确保教程内容的质量和阅读体验。

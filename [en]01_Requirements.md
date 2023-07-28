@@ -231,7 +231,7 @@ But don't skip it lightly, remember, `Learning by doing`, you can still learn a 
 - You did it, you thought out a whole set of solutions from a word from the boss, it's amazing!
 - It is not an exaggeration to say that requirements analysis is the most important step in the software development process.
 - Every real problem-solving/stable/reliable/maintainable software project needs a clear goal.
-- This goal is achieved by reducing the things to be done to a controllable/accurate/measurable range by means of demand analysis.
+- This goal is achieved by reducing the things to be done to a controllable/accurate/measurable range by means of requirements analysis.
 - The output of requirements analysis is `requirements document`, which is used as a guide for subsequent design and development.
 
 ---

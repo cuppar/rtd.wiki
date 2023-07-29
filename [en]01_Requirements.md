@@ -143,7 +143,7 @@ Again, think for yourself, and draw your thoughts on paper before looking down.
 #### Ok, repeat this process until all interfaces are perfect
 - Maybe we want to know when an uncompleted todo was created
 - Maybe we want to know when a completed todo is completed
--Maybe we want to know when a todo in a recycle bin was thrown into it
+- Maybe we want to know when a todo in a recycle bin was thrown into it
 - Maybe regardless of whether a todo is completed or uncompleted, I can throw it into the recycle bin, or delete it directly
 - There should be a clear distinction between completed and uncompleted todos
 - The todo after being thrown into the recycle bin should be marked

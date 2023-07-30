@@ -405,19 +405,19 @@ Define what attributes and behaviors a todo should have
 
 ```
 item {
-   id, // unique identifier
-   name, // name description
-   completed, // whether to complete
-   deleted, // Whether to throw into the recycle bin
-   created_at, // creation time
-   completed_at, // completed time
-   deleted_at, // delete time
+   id,            // unique identifier
+   name,          // name description
+   completed,     // whether to complete
+   deleted,       // Whether to throw into the recycle bin
+   created_at,    // creation time
+   completed_at,  // completed time
+   deleted_at,    // delete time
 
    // create a new todo
    new(id, name, completed, deleted, created_at, completed_at, deleted_at),
-   to_prettier_string(), // pretty output when displayed on screen
-   to_string(), // Serialize to string for insertion into csv file
-   from_string(), // Deserialize from string to todo for recovery from csv file
+   to_prettier_string(),  // pretty output when displayed on screen
+   to_string(),           // Serialize to string for insertion into csv file
+   from_string(),         // Deserialize from string to todo for recovery from csv file
 }
 ```
 
@@ -426,22 +426,22 @@ Define how to convert between todo and csv file records, create/delete/modify/re
 
 ```
 csv {
-   filename, // csv file name
-   file, // file handle (an object that stores file-related metadata)
+   filename,    // csv file name
+   file,        // file handle (an object that stores file-related metadata)
 
-   new(), // Open or create a new csv file storage
-   content(), // read file content
+   new(),       // Open or create a new csv file storage
+   content(),   // read file content
 
    // Modify the content at will, start from the `offset` position, delete `delete_size` bytes, and write the `write_content` string
    splice(offset, delete_size, write_content),
 }
 
-add_item(item), // add a todo to the csv file storage
-update_item(item), // modify an existing todo
-delete_item(id), // delete a todo record in a csv file
-get_all() -> item[], // read all todo records and return a todo array
-get_item_by_id(id) -> item, // add a todo to the csv file storage
-get_max_id(), // Return the largest id in the current csv file, so as to calculate the self-incrementing id when adding todo
+add_item(item),               // add a todo to the csv file storage
+update_item(item),            // modify an existing todo
+delete_item(id),              // delete a todo record in a csv file
+get_all() -> item[],          // read all todo records and return a todo array
+get_item_by_id(id) -> item,   // add a todo to the csv file storage
+get_max_id(),                 // Return the largest id in the current csv file, so as to calculate the self-incrementing id when adding todo
 ```
 
 # output design document

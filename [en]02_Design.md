@@ -444,7 +444,7 @@ get_item_by_id(id) -> item,   // add a todo to the csv file storage
 get_max_id(),                 // Return the largest id in the current csv file, so as to calculate the self-incrementing id when adding todo
 ```
 
-# output design document
+# Output design document
 Finally, based on the above content, output a design document. This step is left as an exercise for the readers. After all, the most difficult part has been completed, and the rest is just some text layout work.
 But don't skip it lightly, remember, `Learning by doing`, you can still learn a lot from it, otherwise you will gain nothing.
 

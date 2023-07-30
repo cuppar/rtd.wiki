@@ -215,7 +215,7 @@ It is more appropriate to think about what kind of architecture should be adopte
    - Data storage layer (data mapping/file reading and writing)
 - What is the relationship between modules? Who depends on whom? Try to draw a picture to express these.
 
-![rtd_architecture](https://github.com/cuppar/rtd/blob/master/Tutorial/doc/img/readme/rtd_arch_zh.svg)
+![rtd_architecture](https://github.com/cuppar/rtd/blob/master/Tutorial/doc/img/readme/rtd_arch.svg)
 
 #### Let's imagine:
 - We only need to change the command line interface module to the touch screen of the smart watch, and the csv file to the storage in the smart watch, and our todo application becomes an App on the smart watch.

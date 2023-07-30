@@ -1,9 +1,9 @@
 # The second step of software development, design
 
-[English]() | Chinese
+English | [Chinese](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE%A1)
 
 ---
-[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Bzh%5D01_%E9%9C%80%E6%B1%82) | [next chapter>[TODO]]()
+[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [next chapter>[TODO]]()
 
 # Design is probably the hardest part of the entire software development process
 
@@ -458,4 +458,4 @@ But don't skip it lightly, remember, `Learning by doing`, you can still learn a 
 - We're finally about to start writing some code, come on!
 
 ---
-[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Bzh%5D01_%E9%9C%80%E6%B1%82) | [next chapter>[TODO]]()
+[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [next chapter>[TODO]]()

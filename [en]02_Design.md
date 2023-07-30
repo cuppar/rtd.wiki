@@ -1,6 +1,6 @@
 # The second step of software development, design
 
-English | [Chinese](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE%A1)
+English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE%A1)
 
 ---
 [< previous chapter](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [next chapter>[TODO]]()

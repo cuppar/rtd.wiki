@@ -340,7 +340,7 @@ Define an interface using the form
 function_name(input) -> output
 ```
 
-add a todo
+Add a todo
 ```
 add_item(todo_name) -> result_message
 ```
@@ -350,7 +350,7 @@ List all uncompleted todos
 list_uncompleted() -> result_message
 ```
 
-complete a todo
+Complete a todo
 ```
 complete_item(todo_id) -> result_message
 ```
@@ -385,7 +385,7 @@ Physically delete a todo
 destroy_item(todo_id) -> result_message
 ```
 
-empty trash
+Empty trash
 ```
 destroy_deleted() -> result_message
 ```

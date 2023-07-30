@@ -448,7 +448,7 @@ get_max_id(),                 // Return the largest id in the current csv file, 
 Finally, based on the above content, output a design document. This step is left as an exercise for the readers. After all, the most difficult part has been completed, and the rest is just some text layout work.
 But don't skip it lightly, remember, `Learning by doing`, you can still learn a lot from it, otherwise you will gain nothing.
 
-*If you feel a little strenuous in this chapter, don't worry, it's normal, stop and think about it, or when you start to implement it later, you will come back and think about it, and you will gradually become familiar with it. *
+*If you feel a little strenuous in this chapter, don't worry, it's normal, stop and think about it, or when you start to implement it later, you will come back and think about it, and you will gradually become familiar with it.*
 
 # Summarize
 - You did it, you thought out the whole design plan from the requirements document, it's amazing!

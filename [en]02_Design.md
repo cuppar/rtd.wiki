@@ -253,13 +253,13 @@ Interface design can be said to be a further refinement of architecture design. 
 #### Command Line Interface Layer
 Provide operation instructions to the user and call the lower layer interface
 
-help document
+Help document
 ```
 rtd -h
 rtd --help
 ```
 
-add a todo
+Add a todo
 ```
 rtd -a <item-name>
 rtd --add <item-name>
@@ -274,7 +274,7 @@ rtd -l uncompleted
 rtd --list uncompleted
 ```
 
-complete a todo
+Complete a todo
 ```
 rtd -c <item-id>
 rtd --complete <item-id>
@@ -315,7 +315,7 @@ Physically delete a todo
 rtd --destroy <item-id>
 ```
 
-empty trash
+Empty trash
 ```
 rtd --destroy-deleted
 ```

@@ -3,7 +3,7 @@
 English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE%A1)
 
 ---
-[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [next chapter>[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [Next >[TODO]]()
 
 # Design is probably the hardest part of the entire software development process
 
@@ -458,4 +458,4 @@ But don't skip it lightly, remember, `Learning by doing`, you can still learn a 
 - We're finally about to start writing some code, come on!
 
 ---
-[< previous chapter](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [next chapter>[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D01_Requirements) | [Next >[TODO]]()

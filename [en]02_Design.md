@@ -110,7 +110,7 @@ Destroy todo <todo-id> fail: <why>
 Clear all todos fail: <why>
 ```
 
-- List all unfinished todos
+- List all uncompleted todos
 ```
 List uncompleted todos fail: <why>
 ```
@@ -265,7 +265,7 @@ rtd -a <item-name>
 rtd --add <item-name>
 ```
 
-List all unfinished todos
+List all uncompleted todos
 ```
 rtd
 rtd -l
@@ -345,7 +345,7 @@ add a todo
 add_item(todo_name) -> result_message
 ```
 
-List all unfinished todos
+List all uncompleted todos
 ```
 list_uncompleted() -> result_message
 ```

@@ -12,7 +12,7 @@ English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE
    - safety
    - performance
    - user experience
-   - robustness (robustness)
+   - robustness
    - Scalability
    - Maintainability
    - etc
@@ -27,7 +27,7 @@ English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D02_%E8%AE%BE%E8%AE
    - UI design
    - Interactive Design
    - Architecture design
-   - interface design
+   - Interface design
    - etc
 
 # Let's do the hard part
@@ -67,20 +67,20 @@ Well, I'm assuming you've finished your thinking and have your answer.
 
 Here are my thoughts, you can compare them with yours. This just represents my own thinking, does not mean that I am right.
 
-#### [user input](https://github.com/cuppar/rtd/blob/master/readme_zh.md#%E6%B7%BB%E5%8A%A0%E4%B8%80%E4% B8%AAtodo)
+#### [user input](https://github.com/cuppar/rtd#add-a-todo)
 
 #### Program output, in addition to the content in the above link, error handling is also required
-- add a todo
+- Add a todo
 ```
 Add <todo-name> fail: <why>
 ```
 
-- complete a todo
+- Complete a todo
 ```
 Completed todo <todo-id> fail: <why>
 ```
 
-- mark a completed todo as incomplete
+- Mark a completed todo as incomplete
 ```
 Uncompleted todo <todo-id> fail: <why>
 ```
@@ -143,7 +143,7 @@ Architecture design refers to splitting the entire software system into multiple
 - Reasonable architecture has many other benefits, including but not limited to:
    - Multiplexing
    - Easy to expand
-   - easy maintenance
+   - Easy maintenance
    - Reduce communication costs
    - etc
 
@@ -192,15 +192,15 @@ It is more appropriate to think about what kind of architecture should be adopte
 - What behaviors are involved in RTD applications?
    - Interact with users
      - Parsing of command line parameters
-     - True and false result output
+     - Successful and failure result output
    - Implement user instructions
-     - add todos
-     -Complete todos
-     -...
-   - save user's data
+     - Add todo
+     - Complete todo
+     - ...
+   - Store user's data
      - Define what a todo includes
        - Data model definition
-     - where?
+     - Where to store?
        - csv file
      - How to read and write?
        - File reading and writing
@@ -224,7 +224,7 @@ It is more appropriate to think about what kind of architecture should be adopte
 
 Isn't it great?
 
-## interface design
+## Interface design
 Interface design can be said to be a further refinement of architecture design. The interaction between each module is determined using a more formal definition. Think about it. According to the above architecture, what kind of interface should each module provide to the outside world?
 
 ### Don't look down until you're done thinking, or you'll get nothing and just waste your time!

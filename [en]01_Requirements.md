@@ -3,7 +3,7 @@
 English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D01_%E9%9C%80%E6%B1%82)
 
 ---
-[< Prev](https://github.com/cuppar/rtd/wiki) | [Next >[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki) | [Next >](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design)
 
 # Why don't we start setting up a Rust development environment and write some code?
 - Requirements analysis and design are the two most important parts in the software development process
@@ -235,4 +235,4 @@ But don't skip it lightly, remember, `Learning by doing`, you can still learn a 
 - The output of requirements analysis is `requirements document`, which is used as a guide for subsequent design and development.
 
 ---
-[< Prev](https://github.com/cuppar/rtd/wiki) | [Next >[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki) | [Next >](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design)

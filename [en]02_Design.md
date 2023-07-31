@@ -450,7 +450,7 @@ But don't skip it lightly, remember, `Learning by doing`, you can still learn a 
 
 *If you feel a little strenuous in this chapter, don't worry, it's normal, stop and think about it, or when you start to implement it later, you will come back and think about it, and you will gradually become familiar with it.*
 
-# Summarize
+# Summary
 - You did it, you thought out the whole design plan from the requirements document, it's amazing!
 - It is not an exaggeration to say that software design is the most difficult step in the software development process.
 - The output of software design is the `design document`, which is used as a guide for subsequent development.

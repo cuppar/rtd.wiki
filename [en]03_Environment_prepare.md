@@ -16,7 +16,7 @@ According to the operating system used by the reader, one-click installation of 
    - [`IntelliJ IDEA`](https://www.jetbrains.com/idea/), an integrated development environment that supports Rust
    -...
 - If you are an experienced developer, just choose your favorite editor.
-- If you are new to programming, it is recommended to use `VS Code` + [`rust-analyzer`](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) plug-in, because the configuration is simple, powerful.
+- If you are new to programming, it is recommended to use [`VS Code`](https://code.visualstudio.com/) + [`rust-analyzer`](https://marketplace.visualstudio.com/items?itemName=rust-lang.rust-analyzer) plug-in, because the configuration is simple, powerful.
 
 # Hello world
 - Choose the directory where you want to save the project code, and initialize the project

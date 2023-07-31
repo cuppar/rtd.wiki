@@ -6,7 +6,7 @@ English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D03_%E7%8E%AF%E5%A2
 [< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design) | [Next >[TODO]]()
 
 # Install Rust
-According to the operating system used by the reader, one-click installation of Rust on the [Rust official website] (https://www.rust-lang.org/tools/install)
+According to the operating system used by the reader, one-click installation of Rust on the [Rust official website](https://www.rust-lang.org/tools/install)
 
 # Editor
 - Any editor is fine, notepad is fine in theory, but not practical.

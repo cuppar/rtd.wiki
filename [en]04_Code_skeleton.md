@@ -1,9 +1,9 @@
 # Write code skeleton
 
-[English]() | Chinese
+English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D04_%E4%BB%A3%E7%A0%81%E9%AA%A8%E6%9E%B6)
 
 ---
-[< Previous chapter](https://github.com/cuppar/rtd/wiki/%5Bzh%5D03_%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87) | [next chapter>[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D03_Environment_prepare) | [Next >[TODO]]()
 
 # modules
 We first add 4 files in the `src` directory, corresponding to the architecture layers in the design document:
@@ -159,11 +159,11 @@ Run the code, if you can see the following output, it means that the entire link
 
 ![cargo_run](https://github.com/cuppar/rtd/blob/master/Tutorial/doc/img/04/cargo_run.png)
 
-# Summarize
+# Summary
 - [Complete code for this chapter](https://github.com/cuppar/rtd/tree/master/Tutorial/code/04/rtd)
 - We have mapped the architecture and interfaces in the design document to the Rust module system one by one, and everything is very clear.
 - But our current interface only has function names and lacks proper input and output definitions
 - Alright, let's start refining our interface definition!
 
 ---
-[< Previous chapter](https://github.com/cuppar/rtd/wiki/%5Bzh%5D03_%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87) | [next chapter>[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D03_Environment_prepare) | [Next >[TODO]]()

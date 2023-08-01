@@ -5,7 +5,7 @@ English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D04_%E4%BB%A3%E7%A0
 ---
 [< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D03_Environment_prepare) | [Next >[TODO]]()
 
-# modules
+# Modules
 We first add 4 files in the `src` directory, corresponding to the architecture layers in the design document:
 ```
 main.rs
@@ -22,7 +22,7 @@ Now Rust can only see `main.rs` and `lib.rs`, because these two are the default 
 - `library crate` refers to a library `crate` that provides a reusable functional interface, compiled into `Rust library`
 
 
-## module link
+## Module link
 So how to make Rust see all files?
 
 ### Modify lib.rs content
@@ -41,10 +41,10 @@ At this point our 5 files are divided into two crates
    - lib.rs
      - service.rs
      - model.rs
-     -storage.rs
+     - storage.rs
 
-# interface of each module
-We write each interface in the design document into the corresponding file, only care about the interface, not how to implement it. Only care about the main contradiction, not the secondary contradiction.
+# Interface of each module
+We write each interface in the design document into the corresponding file, only care about the interface, not how to implement it. Only care about the primary contradiction, not the secondary contradiction.
 
 ## storage.rs
 
@@ -83,9 +83,9 @@ Here are some new things worth our attention:
    - Regarding what `File` is, don’t worry about it now, the subsequent chapters will explain it in detail
 - `pub fn add_item(){...}`
    - this is a function definition
-   - `pub`, specifying that this function can be called by people outside the module, `pub` can also be used to modify other objects, such as `mod`, `struct`, `enum`, `struct member`, `enum variant`, etc. wait
+   - `pub`, specifying that this function can be called by people outside the module, `pub` can also be used to modify other objects, such as `mod`, `struct`, `enum`, `struct member`, `enum variant`, etc.
    - `fn fn_name(){...}`, function definition
-   - `xxx!()`, macro definitions that end with `!` are like functions, macros are an advanced topic, don’t care about it for now, just understand it as a function call
+   - `xxx!()`, Something like function call and end with `!` are micro, macros are an advanced topic, don’t care about it for now, just understand it as a function call
 - `struct Csv{...}`, structure definition, combining some objects to form a larger object
 - `filename: String`, `variable: Type`
 - `impl Csv {...}`, the implementation block of a certain structure, defines some functions associated with this structure, and can call the associated function through `Csv::filename()`
@@ -104,10 +104,10 @@ pub fn add_item() {
 Here are some new things worth our attention:
 - `use crate::...`, we can also `use` the `crate` where the file itself is located
 - `...::storage{self, update_item}`, you can use this form to `use` multiple objects under a certain module or the module itself
-- When `add_item as storage_add_item()`, `use`, you can use `as` to give the object of `use` an alias to avoid naming conflicts
+- `add_item as storage_add_item()`, when `use`, you can use `as` to give the object of `use` an alias to avoid naming conflicts
 - Readers are advised to supplement other interface content as an exercise. After the supplement is completed, you can view the complete code of this chapter as a reference
 
-##model.rs
+## model.rs
 ```Rust
 #[allow(unused)]
 pub struct Item {
@@ -130,7 +130,7 @@ Here are some new things worth our attention:
 - `#[...]`, attributes can also only modify an object, not the entire file, note that it is not `#![...]`
 - `todo!()`, Rust has a built-in todo macro, which is convenient for us to organize the code. If the code containing todo is called during compilation, the compiler will remind you.
 
-##lib.rs
+## lib.rs
 ```Rust
 mod service;
 mod model;
@@ -154,7 +154,7 @@ fn main() {
 Here are some new things worth our attention:
 - `use rtd::xxx`, `rtd` is the name of `library crate` provided by our `lib.rs`, determined by `cargo new rtd`
 
-# run the code
+# Run the code
 Run the code, if you can see the following output, it means that the entire link from `main.rs` to `storage.rs` is connected
 
 ![cargo_run](https://github.com/cuppar/rtd/blob/master/Tutorial/doc/img/04/cargo_run.png)

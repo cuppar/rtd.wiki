@@ -3,7 +3,7 @@
 English | [中文](https://github.com/cuppar/rtd/wiki/%5Bzh%5D03_%E7%8E%AF%E5%A2%83%E5%87%86%E5%A4%87)
 
 ---
-[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design) | [Next >[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design) | [Next >](https://github.com/cuppar/rtd/wiki/%5Ben%5D04_Code_skeleton)
 
 # Install Rust
 According to the operating system used by the reader, one-click installation of Rust on the [Rust official website](https://www.rust-lang.org/tools/install)
@@ -55,4 +55,4 @@ cargo run
 - Alright, let's start implementing our design!
 
 ---
-[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design) | [Next >[TODO]]()
+[< Prev](https://github.com/cuppar/rtd/wiki/%5Ben%5D02_Design) | [Next >](https://github.com/cuppar/rtd/wiki/%5Ben%5D04_Code_skeleton)

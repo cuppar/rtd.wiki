@@ -6,6 +6,3 @@ Cuppar He(He Zhiying), software development engineer, likes programming, technic
 
 ### 关于反馈
 每一位读者的进步和成长是我更新教程的最大动力。 不要吝啬你的言语。 无论是跟随教程途中遇到的问题、教材的缺失还是有任何意见和建议，都欢迎您留下您的意见或问题。 如果你喜欢我的教程，也可以给我一个star，我会很高兴的。
-
-### 关于作者
-何志颖(Cuppar He), 软件开发工程师, 喜欢编程, 技术写作, 学习新东西, 尤其是计算机科学, 曾就职于[SAP](https://www.sap.com/)([世界百强](https://www.rankingthebrands.com/Brand-detail.aspx?brandID=22))和[阿里巴巴集团](https://www.alibabagroup.com/)([世界百强](https://www.rankingthebrands.com/Brand-detail.aspx?brandID=6245)&中国互联网巨头)。目前我在Gap Year, 如果你在寻找软件开发工程师并且能提供优质的offer(远程和现场都可以), 请与我联系`cuppar.hzy@gmail.com`。
